@@ -10,3 +10,5 @@
 ## Étape 4 : La Fusion Guidée par le Texte (Minor Fusion Unit)
 
 ## Étape 5 : Assemblage dans le modèle final DEVANet & Entrainement/Validation
+
+## Bonus : Génération de Dataset à partir de 5 exemples de notre Dataset MELD
